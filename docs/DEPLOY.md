@@ -126,7 +126,7 @@ curl -fsSL https://<your-api>.onrender.com/api/health | python3 -c 'import json,
 > the repo root. Manual re-check anytime via Actions → deploy-gate → Run
 > workflow.
 
-A weekly `supply-chain` workflow audits the full tree on Monday 06:17 UTC and
+A monthly `supply-chain` workflow audits the full tree on the 1st at 06:17 UTC and
 fails only on critical advisories; it also asserts that the root lockfile is the
 only one tracked. Production installs use `--omit=dev`, where the audit is
 clean.

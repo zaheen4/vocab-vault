@@ -155,7 +155,7 @@ account's due cards.
 CI (`.github/workflows/ci.yml`) runs lint, Tailwind lint, unit tests, the
 production build, and `docs:check` on every pull request with Node 22, and again
 on Node 24 for pushes to `main`. `.github/workflows/supply-chain.yml` keeps the
-lockfile root-only and audits dependencies weekly. Playwright is deliberately
+lockfile root-only and audits dependencies monthly. Playwright is deliberately
 not in CI.
 
 ## API
