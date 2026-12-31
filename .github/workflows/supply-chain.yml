@@ -17,9 +17,10 @@ on:
       - 'client/package.json'
       - 'server/package.json'
   schedule:
-    # Advisory databases change without any commit, so review them weekly
-    # instead of discovering breakage in the middle of an unrelated PR.
-    - cron: '17 6 * * 1'
+    # Advisory databases change without any commit, so review them monthly
+    # instead of discovering breakage in the middle of an unrelated PR. This is
+    # finished coursework with no active maintenance, so weekly is noise.
+    - cron: '17 6 1 * *'
   workflow_dispatch:
 
 concurrency:
@@ -45,7 +46,7 @@ jobs:
           echo "Only the root package-lock.json is tracked."
 
   audit:
-    name: weekly audit
+    name: monthly audit
     runs-on: ubuntu-latest
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     steps:
